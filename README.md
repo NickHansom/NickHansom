@@ -1,16 +1,14 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm NickHansom
 
-<!--
-**NickHansom/NickHansom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building small tools and services with NickHansom.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building and documenting small projects.
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NickHansom&layout=compact&theme=merko" height="150" />
+
+<img src="https://streak-stats.demolab.com?user=NickHansom&theme=merko&hide_border=true" height="150" />
+
+![Profile views](https://komarev.com/ghpvc/?username=NickHansom&color=F05138)
